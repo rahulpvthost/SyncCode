@@ -40,7 +40,11 @@ SyncCode follows a client-server architecture where multiple users connect to a 
 
 ### Architecture Diagram
 
-![Docker and AWS Architecture]([./docs/images/docker-aws-architecture.png](https://chatgpt.com/s/m_6b1412ab81288191952e3a1404ff97be))
+![Docker AWS Collaborative Editor Architecture](./Docker%20AWS%20Collaborative%20Editor%20Architecture.png)
+
+### Project Images 
+![Docker AWS Collaborative Editor Architecture](./code%20editor.png)
+![Docker AWS Collaborative Editor Architecture](./login%20page.png)
 
 ## 📂 Project Structure
 
