@@ -50,7 +50,7 @@ SyncCode follows a client-server architecture where multiple users connect to a 
 
 **Login Page**
 
-![SyncCode Login Page](./docs/login-page.png)
+![SyncCode Login-Page](./docs/login-page.png)
 
 ## Project Structure
 
