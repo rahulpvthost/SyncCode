@@ -1,13 +1,13 @@
 # SyncCode – Real-Time Collaborative Code Editor
 
-SyncCode is a real-time collaborative code editor that allows multiple developers to write and edit code simultaneously from different locations. It provides a shared coding environment where changes made by one user are instantly synchronized with other connected users.
+SyncCode is a real-time collaborative code editor that allows multiple developers to write and edit code simultaneously from different locations. Changes made by one user are synchronized with other connected users, providing a shared coding environment.
 
-Built using React, Monaco Editor, Node.js, Socket.IO and Yjs, SyncCode focuses on real-time collaboration and a smooth code-editing experience. The application is containerized using Docker and uses AWS services for cloud deployment.
+Built using React, Monaco Editor, Node.js, Socket.IO, and Yjs, SyncCode provides a collaborative coding experience with a VS Code-like editor interface. Docker and AWS services are used for containerization and cloud deployment.
 
-##  Features
+## Features
 
 - **Real-Time Collaboration:** Multiple users can work on the same code document simultaneously.
-- **Live Synchronization:** Changes are synchronized instantly using Yjs and Socket.IO.
+- **Live Synchronization:** Changes are synchronized using Yjs and Socket.IO.
 - **Code Editor:** Monaco Editor provides a VS Code-like editing experience.
 - **Syntax Highlighting:** Supports syntax highlighting for different programming languages.
 - **Shared Workspace:** Users can collaborate within a common coding environment.
@@ -28,56 +28,56 @@ Built using React, Monaco Editor, Node.js, Socket.IO and Yjs, SyncCode focuses o
 | AWS ECR | Docker image storage |
 | AWS ECS | Container deployment |
 
-## 🏗️ System Architecture
+## System Architecture
 
 SyncCode follows a client-server architecture where multiple users connect to a common backend server.
 
 - **Frontend:** React and Monaco Editor provide the coding interface.
-- **Real-Time Layer:** Yjs manages concurrent document changes, while Socket.IO transports synchronization updates.
+- **Real-Time Layer:** Yjs manages collaborative document changes, while Socket.IO handles communication between connected users.
 - **Backend:** Node.js and Express.js handle server-side operations.
 - **Containerization:** Docker packages the application into containers.
-- **Cloud Deployment:** AWS ECR stores container images, and AWS ECS runs the containers.
+- **Cloud Deployment:** AWS ECR stores container images, and AWS ECS is used to run containers.
 
 ### Architecture Diagram
 
-![Docker AWS Collaborative Editor Architecture](./Docker%20AWS%20Collaborative%20Editor%20Architecture.png)
+![Docker AWS Collaborative Editor Architecture](./docs/Docker%20AWS%20Collaborative%20Editor%20Architecture.png)
 
-### Project Images 
-![Docker AWS Collaborative Editor Architecture](./code%20editor.png)
-![Docker AWS Collaborative Editor Architecture](./login%20page.png)
+### Application Screenshots
 
-## 📂 Project Structure
+**Code Editor**
+
+![SyncCode Code Editor](./docs/code%20editor.png)
+
+**Login Page**
+
+![SyncCode Login Page](./docs/login%20page.png)
+
+## Project Structure
 
 ```text
 SyncCode/
 │
-├── Frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── Dockerfile
-│
-├── Backend/
-│   ├── server.js
-│   ├── package.json
-│   └── Dockerfile
+├── D-AWS/
+│   ├── Backend/
+│   └── Frontend/
 │
 ├── docs/
-│   └── images/
-│       └── docker-aws-architecture.png
+│   ├── Docker AWS Collaborative Editor Architecture.png
+│   ├── code editor.png
+│   └── login page.png
 │
+├── .dockerignore
 ├── .gitignore
+├── dockerfile
 └── README.md
 ```
 
-*The folder structure may vary depending on the final implementation.*
-
-## ⚙️ Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahulpvthost/SyncCode.git
 ```
 
 ### 2. Navigate to the Project
@@ -89,7 +89,7 @@ cd SyncCode
 ### 3. Install Backend Dependencies
 
 ```bash
-cd Backend
+cd D-AWS/Backend
 npm install
 ```
 
@@ -104,7 +104,7 @@ npm run dev
 Open another terminal:
 
 ```bash
-cd Frontend
+cd D-AWS/Frontend
 npm install
 ```
 
@@ -116,9 +116,9 @@ npm run dev
 
 Open the local URL displayed by Vite in your browser.
 
-## 🐳 Docker
+## Docker
 
-Docker is used to containerize the application so that it can run consistently across different environments.
+Docker is used to containerize the application so it can run consistently across different environments.
 
 The Docker workflow includes:
 
@@ -128,21 +128,23 @@ The Docker workflow includes:
 - Managing application dependencies.
 - Preparing images for cloud deployment.
 
-## ☁️ AWS Deployment
+## AWS Deployment
 
-AWS services are used to manage and deploy the containerized application.
+AWS services are used for container image management and deployment.
 
-**Amazon ECR (Elastic Container Registry)**
+### Amazon ECR (Elastic Container Registry)
+
 - Stores Docker images.
-- Provides a repository for application images.
+- Provides repositories for application images.
 - Supports image management and versioning.
 
-**Amazon ECS (Elastic Container Service)**
-- Runs Docker containers.
-- Manages task definitions.
-- Deploys and manages application services.
+### Amazon ECS (Elastic Container Service)
 
-## 🔮 Future Improvements
+- Runs Docker containers.
+- Uses task definitions to configure containers.
+- Manages application services and deployments.
+
+## Future Improvements
 
 - User authentication and authorization.
 - Private collaborative coding rooms.
@@ -151,12 +153,12 @@ AWS services are used to manage and deploy the containerized application.
 - Persistent code storage.
 - Code execution in isolated environments.
 
-## 👨‍💻 Project Status
+## Project Status
 
 **Completed**
 
-SyncCode is successfully developed with real-time collaborative code editing and cloud deployment using Docker and AWS.
+The real-time collaborative code editor has been developed using React, Monaco Editor, Yjs, and Socket.IO. Docker and AWS ECR/ECS have been used for the containerization and deployment workflow.
 
-## 📄 License
+## License
 
-This project is intended for educational and learning purposes.
+This project is available under the MIT License.
